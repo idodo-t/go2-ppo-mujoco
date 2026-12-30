@@ -1,0 +1,5 @@
+gymnasium>=1.0
+mujoco>=3.2
+numpy>=1.26
+torch>=2.2
+pytest>=8.0
