@@ -19,3 +19,12 @@ Download or select a compatible Go2 MJCF model in `assets/` and set `--model`. T
 - `go2_ppo/train.py`: PPO training entry point
 - `go2_ppo/env.py`: velocity-tracking environment wrapper
 - `tests/`: smoke tests
+
+## Documentation
+
+- [Experimental protocol](docs/EXPERIMENT.md)
+- [Known limitations](docs/LIMITATIONS.md)
+
+## Status
+
+This repository is a reproducible training/evaluation scaffold. It does not include fabricated learning curves, benchmark claims, or a proprietary Go2 model.
